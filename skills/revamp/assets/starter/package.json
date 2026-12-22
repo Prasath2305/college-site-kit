@@ -1,0 +1,35 @@
+{
+  "name": "college-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src",
+    "types": "tsc --noEmit",
+    "harvest": "node tools/harvest.mjs",
+    "sheets": "node tools/photos.mjs sheets",
+    "photos": "node tools/photos.mjs make",
+    "check": "node tools/check.mjs",
+    "shots": "node tools/shots.mjs",
+    "og": "node tools/shots.mjs og",
+    "live": "node tools/live.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cheerio": "1.2.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6",
+    "typescript": "^5"
+  }
+}

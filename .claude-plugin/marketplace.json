@@ -1,0 +1,11 @@
+{
+  "name": "college-site-kit",
+  "owner": { "name": "College site team" },
+  "plugins": [
+    {
+      "name": "college-site",
+      "source": "./",
+      "description": "Rebuild a college website from its address as a premium Next.js concept, and publish it through GitHub and Vercel."
+    }
+  ]
+}
